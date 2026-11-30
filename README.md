@@ -1,5 +1,7 @@
 A word of warning : The following work has not yet been published and peer reviewed and should be considered as a research preview. Treat it as such.
 
+**30/11/26** : A v2 is in progress after some reviews picked up some points worth updating in the paper, mostly on some experimental issues that need to be cleared out for fairness, with a few minor fixes too.
+
 # FERRETS
 
 FERRETS (Fast Exact Random Radix Encodings of Time Series) is a symbolic
